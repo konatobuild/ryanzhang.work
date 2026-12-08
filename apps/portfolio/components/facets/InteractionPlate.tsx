@@ -17,7 +17,7 @@ export function InteractionPlate({ className }: { className?: string }) {
   return (
     <Image
       className={className}
-      src="/mockups/studio-display.png"
+      src="/mockups/studio-display.webp"
       alt="Apple Pro Display XDR — interaction work shown on screen"
       width={3994}
       height={3060}

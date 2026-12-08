@@ -108,7 +108,7 @@ const SLOT_DEFS: SlotMeta[] = [
     anchor: "02",
     label: "Plate 01",
     plateNumber: 1,
-    imageSrc: "/industrial/plate-01.png",
+    imageSrc: "/industrial/plate-01.webp",
     imageAlt: "Pour-over coffee set on burgundy ground — product hero",
   },
   {
@@ -118,12 +118,12 @@ const SLOT_DEFS: SlotMeta[] = [
     plates: [
       {
         number: 2,
-        imageSrc: "/industrial/plate-02-v2.png",
+        imageSrc: "/industrial/plate-02-v2.webp",
         imageAlt: "Translucent rain-shell backpack worn — product detail",
       },
       {
         number: 3,
-        imageSrc: "/industrial/plate-03.png",
+        imageSrc: "/industrial/plate-03.webp",
         imageAlt: "Phone mounted on articulated handheld grip — product detail",
       },
     ],
@@ -133,7 +133,7 @@ const SLOT_DEFS: SlotMeta[] = [
     anchor: "04",
     label: "Plate 04",
     plateNumber: 4,
-    imageSrc: "/industrial/plate-04.jpg",
+    imageSrc: "/industrial/plate-04.webp",
     imageAlt: "UNLEASH custom 3D-printed sports insole — concept layout",
   },
   {
@@ -141,7 +141,7 @@ const SLOT_DEFS: SlotMeta[] = [
     anchor: "05",
     label: "Plate 05",
     plateNumber: 5,
-    imageSrc: "/industrial/plate-05.jpg",
+    imageSrc: "/industrial/plate-05.webp",
     imageAlt: "Pour-over set on café table — atmospheric product still",
   },
   {
@@ -149,7 +149,7 @@ const SLOT_DEFS: SlotMeta[] = [
     anchor: "06",
     label: "Plate 06",
     plateNumber: 6,
-    imageSrc: "/industrial/plate-06.jpg",
+    imageSrc: "/industrial/plate-06.webp",
     imageAlt: "Mechanical keyboard on liquid-glass surface",
   },
   {
@@ -159,12 +159,12 @@ const SLOT_DEFS: SlotMeta[] = [
     plates: [
       {
         number: 7,
-        imageSrc: "/industrial/plate-07.jpg",
+        imageSrc: "/industrial/plate-07.webp",
         imageAlt: "Compact desktop speaker on concrete surface — product hero",
       },
       {
         number: 8,
-        imageSrc: "/industrial/plate-08-v2.jpg",
+        imageSrc: "/industrial/plate-08-v2.webp",
         imageAlt: "Mechanical keyboard angled on dark ground — product hero",
       },
     ],
@@ -174,7 +174,7 @@ const SLOT_DEFS: SlotMeta[] = [
     anchor: "08",
     label: "Plate 09",
     plateNumber: 9,
-    imageSrc: "/industrial/plate-09.jpg",
+    imageSrc: "/industrial/plate-09.webp",
     imageAlt: "Angle grinder cutting steel — workshop maker process",
   },
   { kind: "card-colophon", anchor: "09", label: "Inquiry" },
@@ -860,7 +860,7 @@ const ON_RECORD: OnRecordEntry[] = [
     name: "London Design Awards: Silver",
     abbrev: "London",
     designation: "Silver",
-    logoSrc: "/awards/london-silver.png",
+    logoSrc: "/awards/london-silver.webp",
   },
 ];
 

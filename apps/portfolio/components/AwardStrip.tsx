@@ -25,7 +25,7 @@ const awards: Award[] = [
     scale: 0.75,
   },
   {
-    src: "/awards/london-silver.png",
+    src: "/awards/london-silver.webp",
     alt: "London Design Awards — Silver",
     scale: 0.6,
   },

@@ -14,11 +14,11 @@ const nextConfig: NextConfig = {
     // `.claude/worktrees/` which it otherwise skips during auto-inference.
     root: os.homedir(),
   },
-  // Next.js 16 requires quality values be allowlisted. Default is [75] only —
-  // any other quality prop silently falls back to 75. Enable higher tiers
-  // for hero and case-study photography.
+  // Images in /public are already web-sized webp files, so they are served
+  // as-is. Vercel's image optimizer counted every width × quality variant
+  // against the Hobby plan's monthly transformation quota and ran it out.
   images: {
-    qualities: [75, 90, 100],
+    unoptimized: true,
   },
   async rewrites() {
     return {
