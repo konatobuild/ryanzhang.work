@@ -244,7 +244,7 @@ const gallery: GalleryItem[] = [
     layout: "bleed",
     aspect: "4 / 3",
     image: {
-      src: "/work/saas-landing/01-hero.png",
+      src: "/work/saas-landing/01-hero.webp",
       alt: "LATTICE landing page hero rendered on a laptop, suspended among floating monochrome rocks.",
     },
   },
@@ -254,7 +254,7 @@ const gallery: GalleryItem[] = [
     layout: "contained",
     aspect: "4062 / 2182",
     image: {
-      src: "/work/saas-landing/02-manifesto.jpg",
+      src: "/work/saas-landing/02-manifesto.webp",
       alt: "LATTICE manifesto section on a dark laptop screen, framed by floating monochrome rocks.",
     },
   },
@@ -264,7 +264,7 @@ const gallery: GalleryItem[] = [
     layout: "left",
     aspect: "3567 / 3988",
     image: {
-      src: "/work/saas-landing/03-architecture.jpg",
+      src: "/work/saas-landing/03-architecture.webp",
       alt: "LATTICE deploy panel on a tablet — Cloud at $0.0008, Self-Hosted at $240k — framed by floating monochrome rocks.",
     },
   },
@@ -274,7 +274,7 @@ const gallery: GalleryItem[] = [
     layout: "right",
     aspect: "2454 / 2840",
     image: {
-      src: "/work/saas-landing/04-deploy.jpg",
+      src: "/work/saas-landing/04-deploy.webp",
       alt: "LATTICE benchmarks panel — 97.3%, 11ms, 2.8× — on a tilted laptop screen against monochrome rocks.",
     },
   },
