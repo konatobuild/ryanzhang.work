@@ -20,6 +20,15 @@ const nextConfig: NextConfig = {
   images: {
     unoptimized: true,
   },
+  // The standalone selection and its downloadable files are shared by URL.
+  async headers() {
+    return [
+      {
+        source: "/rdi/:path*",
+        headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }],
+      },
+    ];
+  },
   async rewrites() {
     return {
       beforeFiles: [
